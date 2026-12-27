@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Apex 3D</string>
+
+    <!-- Title Screen -->
+    <string name="title_play">PLAY</string>
+    <string name="title_garage">GARAGE</string>
+    <string name="mode_endless">ENDLESS</string>
+    <string name="mode_time_attack">TIME ATTACK</string>
+    <string name="label_best">BEST</string>
+    <string name="label_coins">COINS</string>
+
+    <!-- Tracks -->
+    <string name="track_coastal">Coastal</string>
+    <string name="track_tokyo">Tokyo Bay</string>
+    <string name="track_alpine">Alpine</string>
+
+    <!-- HUD -->
+    <string name="hud_kmh">KM/H</string>
+    <string name="hud_score">SCORE</string>
+    <string name="hud_dist">DIST</string>
+    <string name="hud_time">TIME</string>
+    <string name="hud_nitro">NITRO</string>
+    <string name="hud_brake">BRAKE</string>
+    <string name="hud_left_steer">Steer left</string>
+    <string name="hud_right_steer">Steer right</string>
+    <string name="hud_pause">Pause game</string>
+    <string name="hud_camera">Switch camera angle</string>
+    <string name="hud_sound_toggle">Toggle sound</string>
+    <string name="hud_tilt_on">Tilt</string>
+    <string name="hud_buttons_on">Touch</string>
+
+    <!-- Camera modes -->
+    <string name="cam_chase">CHASE</string>
+    <string name="cam_high">HIGH</string>
+    <string name="cam_hood">HOOD</string>
+
+    <!-- Garage -->
+    <string name="garage_title">GARAGE</string>
+    <string name="garage_paint">LIVERY</string>
+    <string name="garage_select">SELECT</string>
+    <string name="garage_selected">EQUIPPED</string>
+    <string name="garage_unlock">UNLOCK</string>
+    <string name="garage_drag_hint">Drag car to orbit</string>
+    <string name="stat_speed">TOP SPEED</string>
+    <string name="stat_handling">HANDLING</string>
+    <string name="stat_nitro">NITRO</string>
+    <string name="garage_back">Back</string>
+
+    <!-- Pause / Game Over -->
+    <string name="pause_title">PAUSED</string>
+    <string name="pause_resume">RESUME</string>
+    <string name="pause_restart">RESTART</string>
+    <string name="pause_controls">CONTROLS</string>
+    <string name="pause_audio">AUDIO</string>
+    <string name="pause_menu">MENU</string>
+
+    <string name="gameover_title">RACE OVER</string>
+    <string name="finish_title">FINISH!</string>
+    <string name="gameover_new_best">NEW BEST!</string>
+    <string name="gameover_near_misses">NEAR MISSES</string>
+    <string name="gameover_earned">COINS EARNED</string>
+    <string name="gameover_race_again">RACE AGAIN</string>
+    <string name="gameover_on">ON</string>
+    <string name="gameover_off">OFF</string>
+    <string name="countdown_go">GO!</string>
+    <string name="event_near_miss">NEAR MISS</string>
+    <string name="event_checkpoint">CHECKPOINT</string>
+    <string name="event_boost">NITRO!</string>
+    <string name="event_hit">IMPACT!</string>
+    <string name="not_enough_coins">Need more coins</string>
+</resources>
